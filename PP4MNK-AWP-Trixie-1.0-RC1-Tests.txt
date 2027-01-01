@@ -1,0 +1,31 @@
+PP4MNK AWP Trixie XFCE Fusilli 1.0 RC1 — Test report
+Date: 2027-01-01. Upstream commit: 939ae1d22cfa42c5776d63e746bff53db13edf7a.
+
+PASS — Python source compilation (34 modules including original tools and bootstrap).
+PASS — Shell syntax checks.
+PASS — Initial lightweight preset generation, four desktops and eight independently decoded JPEGs.
+PASS — Standard EWMH desktop selection (desktop 3 of 4).
+PASS — Virtual desktop viewport selection (face 3 of 4 with physical workspace 0).
+PASS — Two active monitor roots mapped by XRandR names.
+PASS — Sequential, previous and random selection logic, including single-image folder.
+PASS — Light daemon start and validated process status with process start time.
+PASS — Native XFCE command integration with simulated desktop properties:
+       native wallpaper updates on both outputs; existing slideshow disabled only where needed.
+PASS — Simulated cube face switch 1 → 3 updates wallpaper on both physical workspace0 properties.
+PASS — Manual Next and full daemon timed rotation at 5 seconds.
+PASS — Autostart entry creation; daemon stop and restoration of five captured properties
+       (original monitor wallpaper paths, styles, slideshow state).
+PASS — Original AWP no-logo raster generator (cave template, 1920 × 1080 decoded PNG).
+PASS — Corrected missing optional fire template: original constants import no longer raises KeyError.
+
+Test method: actual Python 3.13/Pillow and upstream ImageMagick calls in Debian 13.
+Desktop commands xprop/xrandr/xwininfo/xfconf-query substituted by deterministic fixtures; daemon and
+controller were actual processes and files; XFCE settings simulated in a temporary JSON database.
+
+NOT VERIFIED: Real XFCE graphical session, Fusilli cube animation, actual multi-monitor image painting,
+GTK3 panel rendering, original PyQt6 GUIs, SVG rendering via rsvg-convert, theme baking.
+The test executor refused Xorg and D-Bus socket creation; PyQt6/rsvg-convert were unavailable.
+Do not treat simulated EWMH compatibility as a confirmed physical Fusilli test.
+PASS — Final Debian archive metadata and payload extraction (71,630,924 bytes).
+PASS — Portable installer with an isolated home, master asset symlinks, doctor command and first-run preset bootstrap.
+PASS — Source ZIP archive integrity (unzip -t).
